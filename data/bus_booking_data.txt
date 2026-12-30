@@ -1,0 +1,25 @@
+BUS DETAILS
+BUS101
+Rajdhani Travels
+Pune
+Mumbai
+40
+40
+500
+BUS102
+Shivneri Travels
+Pune
+Nagpur
+40
+39
+800
+BUS103
+Pawan Travels
+Pune
+Nashik
+40
+40
+700
+BOOKING DETAILS
+BK1001
+Prasanna Rahangdale

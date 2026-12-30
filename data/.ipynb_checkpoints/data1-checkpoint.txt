@@ -1,0 +1,2 @@
+Arrival : Pune, Mumbai, Nagpur, Nashik
+Departure : Nashik, Pune, Mumbai, Nagpur 
